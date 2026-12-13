@@ -16,9 +16,8 @@
   Anemoia-ESP32 is available on GitHub under the <a href="https://github.com/Shim06/Anemoia-ESP32/blob/main/LICENSE" target="_blank">GNU General Public License v3.0 (GPLv3)</a>.
 </p>
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/2b766040-4717-4ae2-9f72-5637c5ec5cd3"> </video>
-</div>
+![Demo of Anemoia-ESP32 running on a handheld](https://github.com/user-attachments/assets/8568f9c9-52e1-41fc-9a6c-0e3db10ee1a3)
+![Demo of Anemoia-ESP32 running on a CRT TV](https://github.com/user-attachments/assets/11e0810f-c637-41d3-88c5-58878aa7b389)
 
 ---
 
